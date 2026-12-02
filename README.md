@@ -146,6 +146,7 @@ ______________________________________________________________________
 - [bravefrontier_data](https://github.com/cheahjs/bravefrontier_data) - Mobile game data, items and missions information.
 - [CartolaFC](https://www.kaggle.com/schiller/cartolafc) - Popular brazilian fantasy football (from 2014 to 2017).
 - [Chess Game Dataset (Lichess)](https://www.kaggle.com/datasets/datasnaek/chess) - Chess games, including moves, victor, rating, opening details and more.
+- [Cited Feats](https://www.kaggle.com/datasets/citedfeats/citedfeats-power-rankings) - Characters from 26 fictional franchises, including Elden Ring, Dark Souls, Final Fantasy, Pokemon and Monster Hunter, ranked by power with 2,438 citations to the works, each graded shown, stated or scaled. Also 372 recorded deaths. CSV and JSON, CC BY 4.0.
 - [Clash of Clans Screen Segmentation](https://huggingface.co/datasets/nihatxp/clash-of-clans-screen-segmentation-sample) - Labelled attack screens for image segmentation.
 - [Clash royale Dataset](https://www.kaggle.com/swappyk/clash-royale-dataset) - Cards data.
 - [Complete FIFA 2017 Player dataset (Global)](https://www.kaggle.com/artimous/complete-fifa-2017-player-dataset-global) - Players data.
