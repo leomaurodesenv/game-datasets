@@ -40,7 +40,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [Battlefield 4 Stats](https://bf4db.com/stats) - Stats, rankings, and progression of a player.
 - [BoardGameGeek](https://boardgamegeek.com/wiki/page/BGG_XML_API2) - Board games data.
 - [Counter-Strike](https://github.com/pnxenopoulos/csgo) - data parsing for Counter-Strike: Global Offensive (CSGO).
-- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/store-steampowered-com?utm_source=game-datasets&utm_medium=integration) - Steam store game search, app details, regional prices, reviews, news, most-played and top-seller charts. [Website](https://alexandria.firecrawl.dev/categories/entertainment?utm_source=game-datasets&utm_medium=integration).
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/store-steampowered-com?utm_source=game-datasets&utm_medium=integration) - Steam store game search, app details, regional prices, reviews, news, most-played and top-seller charts.
 - [Giant Bomb](https://www.giantbomb.com/api/) - Game data and players review.
 - [IGDB](https://www.igdb.com/api) - General information of games from any platform.
 - [Marvel Developer](https://developer.marvel.com/) - Information about Marvel's vast library of comics.
