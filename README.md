@@ -48,6 +48,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [OpenCritic](https://www.opencritic.com) - Game reviews aggregator.
 - [OpenDota](https://www.opendota.com/) - Platform providing Dota 2 data.
 - [PandaScore](https://pandascore.co/) - Realtime eSports data.
+- [PC Game Trainer Dataset](https://github.com/prometeusz99009/pc-game-trainer-dataset) - Cheat options of PC game trainers, with game build and last-verified date.
 - [PokéAPI](https://pokeapi.co/) - Pokémon data of all generations.
 - [Riot Games](https://developer.riotgames.com/) - Active games, match history, and ranked statistics.
 - [smm-course-search](https://github.com/leomaurodesenv/smm-course-search) - Search courses from Super Mario Maker game.
