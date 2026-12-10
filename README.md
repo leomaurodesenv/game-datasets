@@ -275,6 +275,7 @@ ______________________________________________________________________
 - [PlayerSells Open Data](https://github.com/playersells/open-data/) - Measured streaming and creator datasets: Kick and Twitch viewing by category, simulcasting, and follower and engagement benchmarks (CC BY 4.0).
 - [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game development (art, audio, code, production).
 - [UCI](https://archive.ics.uci.edu/) - Datasets.
+- [GTA Cheats 6](https://gtacheats6.com/) - Structured reference database of Grand Theft Auto cheat codes, vehicles, and console/PC guides.
 
 ______________________________________________________________________
 
