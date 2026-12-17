@@ -141,6 +141,7 @@ ______________________________________________________________________
 - [Animal Crossing New Horizons Catalog](https://www.kaggle.com/datasets/jessicali9530/animal-crossing-new-horizons-nookplaza-dataset) - Comprehensive inventory of items, villagers, clothing, fish/bugs etc.
 - [battle.training open data](https://battle.training/data) - Bot rankings and win, loss, and draw counts from a programming game, available as CSV and JSON under CC BY 4.0.
 - [BJJGraph](https://github.com/diogoseca/bjjgraph) - Transition graph behind a Brazilian jiu-jitsu sparring game, with estimated gi and no-gi outcome probabilities.
+- [Blackjack Expected Values](https://github.com/SlotDropApp/open-data) - Expected value of hit, stand, double and split for all 340 player-hand and dealer-upcard situations, with the best move and the cost of each mistake. CSV and JSON, CC BY 4.0.
 - [Board Game Data](https://www.kaggle.com/mrpantherson/board-game-data) - Data from board games.
 - [Board Games Dataset](https://www.kaggle.com/datasets/sujaykapadnis/board-games) - Board Games Dataset from [BoardGameGeek](https://www.boardgamegeek.com/).
 - [Board Games Dataset](https://www.kaggle.com/datasets/gabrio/board-games-dataset) - Attributes and the ratings from board games in [BoardGameGeek](https://www.boardgamegeek.com/).
