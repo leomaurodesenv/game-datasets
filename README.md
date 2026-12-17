@@ -50,6 +50,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [PandaScore](https://pandascore.co/) - Realtime eSports data.
 - [PokéAPI](https://pokeapi.co/) - Pokémon data of all generations.
 - [Riot Games](https://developer.riotgames.com/) - Active games, match history, and ranked statistics.
+- [ServerRoam](https://serverroam.com/developers/api) - Public API for multiplayer server discovery, player counts, and recent activity across Minecraft, FiveM, and RedM.
 - [smm-course-search](https://github.com/leomaurodesenv/smm-course-search) - Search courses from Super Mario Maker game.
 - [smm-course-viewer](https://github.com/leomaurodesenv/smm-course-viewer) - Read courses from Super Mario Maker saves.
 - [smm-maker-profile](https://github.com/leomaurodesenv/smm-maker-profile) - Fetch the user profile from Super Mario Maker game.
