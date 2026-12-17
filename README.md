@@ -50,6 +50,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [PandaScore](https://pandascore.co/) - Realtime eSports data.
 - [PokéAPI](https://pokeapi.co/) - Pokémon data of all generations.
 - [Riot Games](https://developer.riotgames.com/) - Active games, match history, and ranked statistics.
+- [ServerRoam](https://serverroam.com/developers/api) - Public API for multiplayer server discovery, player counts, and recent activity across Minecraft, FiveM, and RedM.
 - [smm-course-search](https://github.com/leomaurodesenv/smm-course-search) - Search courses from Super Mario Maker game.
 - [smm-course-viewer](https://github.com/leomaurodesenv/smm-course-viewer) - Read courses from Super Mario Maker saves.
 - [smm-maker-profile](https://github.com/leomaurodesenv/smm-maker-profile) - Fetch the user profile from Super Mario Maker game.
@@ -57,6 +58,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [Steam Spy](https://github.com/topics/steamspy) - Game statistical from Steam users profiles.
 - [Steam Web API](https://developer.valvesoftware.com/wiki/Steam_Web_API) - Query tool from Steam.
 - [TGDB](https://github.com/TheGamesDB/TheGamesDB/) - General information of games from any platform. [Website](https://thegamesdb.net/).
+- [The Board Game Database](https://theboardgamedb.com/developers) - Board games data: credits, awards, editions and critics' scores in 7 languages, free and with no key to read. [Website](https://theboardgamedb.com).
 - [unicum.gg](https://unicum.gg/docs) - World of Tanks player, clan, tank and map statistics across EU, NA and Asia, free and with no key. [Website](https://unicum.gg).
 - [vgchartzScrape](https://github.com/GregorUT/vgchartzScrape) - Crawler from [VGChartz](http://www.vgchartz.com).
 - [WhatoPlay](https://whatoplay.com) - Game reviews and ratings aggregator, and a recommender for discovering games.
