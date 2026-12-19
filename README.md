@@ -75,6 +75,7 @@ ______________________________________________________________________
 - [Dungeon Crawl: Stone Soup](https://github.com/crawl/crawl) - Roguelike adventure.
 - [FlightGear Flight Simulator](https://www.flightgear.org/) - Flight simulator.
 - [Halite by Two Sigma](https://www.kaggle.com/c/halite/) - Collect the halite during a match in space.
+- [Handel](https://github.com/zorzalabs/handel) - Property-trading board game where LLM agents, heuristic bots and a self-play RL agent negotiate trades. [Play](https://zorzalabs.github.io/handel/play/).
 - [Infinite Mario Bros](http://www.marioai.org/) - Super Mario competition. Platformer AI antecedent. [Website](http://julian.togelius.com/mariocompetition2009/).
 - [Malmo](https://github.com/Microsoft/malmo) - Platform built on top of [Minecraft](https://www.minecraft.net/en-us/) game.
 - [microRTS](https://github.com/santiontanon/microrts) - RTS game competition. [PT-BR](https://github.com/rubensolv/MicroRTS).
