@@ -217,6 +217,7 @@ ______________________________________________________________________
 - [Travian buildings](https://www.kaggle.com/cblesa/travian-buildings) - Time, cost and bonus of buildings.
 - [World of Warcraft Avatar History](https://www.kaggle.com/mylesoneill/warcraft-avatar-history) - Collection of records.
 - [World of Warcraft Battlegrounds](https://www.kaggle.com/cblesa/world-of-warcraft-battlegrounds) - Details of battlegrounds.
+- [Zenless Zone Zero Redemption Codes](https://github.com/ungabunga55/zzz-codes-dataset) - Every redemption code tracked since the 2024 launch, with rewards, first-seen and expiry dates and server limits, as CSV and JSON (CC BY 4.0). [Website](https://zenlesscodes.com/).
 
 ### Related
 
