@@ -187,6 +187,7 @@ ______________________________________________________________________
 - [Overwatch Ranked Data](https://www.kaggle.com/simonho87/overwatch-ranked-data) - Player and match data.
 - [Overwatch](https://www.kaggle.com/edopic/overwatch) - Heros characteristics.
 - [Path of exile game statistic](https://www.kaggle.com/gagazet/path-of-exile-league-statistic) - Players data.
+- [PC System Requirements of 719 Steam Games](https://www.kaggle.com/datasets/aiwarroom/steam-pc-system-requirements-2026) - Minimum and recommended VRAM, RAM, storage and graphics cards listed on Steam store pages in December 2026, as CSV. [Write-up](https://fpsmatch.com/pc-requirements-study/).
 - [Planet Zoo 2 launch dataset](https://github.com/odebo/planet-zoo-2-dataset) - Species data with biome, enclosure, taxonomy and conservation fields, plus a pairwise cohabitation compatibility matrix.
 - [Platform Experience Dataset](https://drive.google.com/drive/folders/0B93_a48_LnJ0VEc3NklYbWpVZXM) - Super Mario Bros matches. [Paper](https://doi.org/10.1109/ACII.2015.7344647).
 - [Poker Open Data](https://github.com/reflexkik-blip/poker-open-data) - Preflop all-in equity of all 169 hold'em starting hands against 1, 2 and 5 random hands, plus 6-max push/fold solver ranges for 2 to 14 big blinds, as CSV (CC BY 4.0). [Website](https://pokerefx.com/).
