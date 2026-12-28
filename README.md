@@ -42,6 +42,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [Counter-Strike](https://github.com/pnxenopoulos/csgo) - data parsing for Counter-Strike: Global Offensive (CSGO).
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/store-steampowered-com?utm_source=game-datasets&utm_medium=integration) - Steam store game search, app details, regional prices, reviews, news, most-played and top-seller charts.
 - [Giant Bomb](https://www.giantbomb.com/api/) - Game data and players review.
+- [Gold Radar](https://banzhuan-data.pages.dev/en/) - Hourly MMO gold and currency prices across 27 games (OSRS, WoW Token, EVE PLEX, Albion, DNF and more) with a free JSON API and open dataset (CC BY 4.0).
 - [IGDB](https://www.igdb.com/api) - General information of games from any platform.
 - [Marvel Developer](https://developer.marvel.com/) - Information about Marvel's vast library of comics.
 - [metacritc](https://www.metacritic.com/game) - Game reviews and evaluation.
