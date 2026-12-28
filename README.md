@@ -235,6 +235,7 @@ ______________________________________________________________________
 - [PEW-Gaming-Broadband](https://data.world/jshep512/pew-gaming-broadband) - Questions about video games.
 - [Steam Game Data](https://github.com/CraigKelly/steam-data) - Combination of Steam API and Steam Spy.
 - [Steam Games Dataset](https://www.kaggle.com/datasets/nikatomashvili/steam-games-dataset) - Dataset scraped from Steam search system.
+- [Steam Indie Market Data](https://github.com/gamedataly/steam-indie-market-data) - Quantitative Steam indie niche benchmarks, 12-language review splits, and art × gameplay summaries across 66k+ games (2016–2026) from [gamedataly.com](https://gamedataly.com).
 - [Steam Review Datasets](https://github.com/mulhod/steam_reviews) - Steam user reviews.
 - [Steam Store Games](https://www.kaggle.com/datasets/nikdavis/steam-store-games) - Information about 27,000 games scraped from Steam and SteamSpy APIs.
 - [Steam Video Games](https://www.kaggle.com/datasets/tamber/steam-video-games) - Steam user interactions.
