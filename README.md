@@ -36,6 +36,7 @@ ______________________________________________________________________
 
 API is _"a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service"_ (Google).
 
+- [AI Play Chart](https://www.aiplaychart.com/api/) - Games made with AI and Steam games that disclose generative AI, with tools, uses, sources and audience figures, as JSON and CSV under CC BY 4.0.
 - [Battle.net](https://develop.battle.net/) - Collection of games developed by [Blizzard](https://www.blizzard.com).
 - [Battlefield 4 Stats](https://bf4db.com/stats) - Stats, rankings, and progression of a player.
 - [BoardGameGeek](https://boardgamegeek.com/wiki/page/BGG_XML_API2) - Board games data.
