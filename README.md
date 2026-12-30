@@ -50,6 +50,7 @@ API is _"a set of functions and procedures allowing the creation of applications
 - [OpenDota](https://www.opendota.com/) - Platform providing Dota 2 data.
 - [PandaScore](https://pandascore.co/) - Realtime eSports data.
 - [PokéAPI](https://pokeapi.co/) - Pokémon data of all generations.
+- [R36S Game List](https://r36sgamelist.com/api-docs) - Retro game catalogue of 32,000+ titles on 44 systems with genre, year and developer where known, plus emulation compatibility on R36S handhelds, free and with no key. [Website](https://r36sgamelist.com).
 - [Riot Games](https://developer.riotgames.com/) - Active games, match history, and ranked statistics.
 - [ServerRoam](https://serverroam.com/developers/api) - Public API for multiplayer server discovery, player counts, and recent activity across Minecraft, FiveM, and RedM.
 - [smm-course-search](https://github.com/leomaurodesenv/smm-course-search) - Search courses from Super Mario Maker game.
