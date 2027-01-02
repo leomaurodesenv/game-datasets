@@ -250,6 +250,7 @@ ______________________________________________________________________
 
 ## Market Research
 
+- [CS2 VRS Data](https://github.com/cs2brief/cs2-vrs-data) - Dated Valve Regional Standings snapshots for Counter-Strike 2 with rank, VRS points, gap to leader and rank change, in CSV and JSON.
 - [Euro-Monitor, Video Games](https://www.euromonitor.com/) - Strategic Market Researcher.
 - [GamerScroll](https://gamerscroll.com/) - Free daily top-grossing chart history for App Store and Google Play in the US, Japan, Korea, Taiwan and China, plus Steam concurrent players.
 - [Grand View Research, Digital Media](https://www.grandviewresearch.com/industry/digital-media) - Syndicated market research studies.
